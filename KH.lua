@@ -495,7 +495,7 @@ pcall(function()
 	end
 	getgenv().SkinHubInstance = nil
 	if hadPrev or removedGui then
-		cloneref(game:GetService("StarterGui")):SetCore("SendNotification", { Title = "Skin HUB",
+		cloneref(game:GetService("StarterGui")):SetCore("SendNotification", { Title = "KH",
 			Text = "\u{5DF2}\u{68C0}\u{6D4B}\u{5230}\u{91CD}\u{590D}\u{6267}\u{884C}, \u{65E7}\u{7EBF}\u{7A0B}\u{4E0E}\u{5B9E}\u{4F8B}\u{5DF2}\u{5F3A}\u{5236}\u{6E05}\u{7406}",
 			Duration = 3
 		})
@@ -1624,11 +1624,11 @@ pcall(function()
 	SkinHubLogo = ImageManager.GetAsset("SkinHubLogo") or SkinHubLogo
 end)
 __LoadTotal = 100
-Loading = Library:CreateLoading({ Title = "Skin HUB " .. VERSION, Icon = SkinHubLogo, IconSize = UDim2.fromOffset(40, 40), CurrentStep = 0,
+Loading = Library:CreateLoading({ Title = "KH " .. VERSION, Icon = SkinHubLogo, IconSize = UDim2.fromOffset(40, 40), CurrentStep = 0,
 	TotalSteps = __LoadTotal, ShowSidebar = false, AlwaysOnTop = true, WindowWidth = 460,
 	WindowHeight = 220, ContentWidth = 460
 })
-Loading:SetMessage("Skin HUB " .. VERSION)
+Loading:SetMessage("KH " .. VERSION)
 Loading:SetDescription("\u{6B63}\u{5728}\u{521D}\u{59CB}\u{5316}...")
 Loading:SetCurrentStep(0)
 LOADING_TEXT_WHITE = Color3.fromRGB(255, 255, 255)
@@ -1967,7 +1967,7 @@ function L.profileFinalize()
 	end
 end
 task.spawn(function()
-	local msgList = { { 0, "Skin HUB " .. VERSION, "\u{6B63}\u{5728}\u{542F}\u{52A8}..." },
+	local msgList = { { 0, "KH " .. VERSION, "\u{6B63}\u{5728}\u{542F}\u{52A8}..." },
 		{ 15, "\u{521D}\u{59CB}\u{5316}\u{754C}\u{9762}", "\u{51C6}\u{5907} UI \u{8D44}\u{6E90}..." },
 		{ 35, "\u{52A0}\u{8F7D}\u{6A21}\u{5757}", "\u{89E3}\u{6790}\u{811A}\u{672C}\u{6A21}\u{5757}..." },
 		{ 55, "\u{6784}\u{5EFA}\u{529F}\u{80FD}",
@@ -2082,7 +2082,7 @@ __FinishLoading = function()
 	end
 	local function __notifyLoadComplete()
 		pcall(function()
-			cloneref(game:GetService("StarterGui")):SetCore("SendNotification", { Title = "Skin HUB " .. VERSION,
+			cloneref(game:GetService("StarterGui")):SetCore("SendNotification", { Title = "KH " .. VERSION,
 				Text = strFormat("\u{5DF2}\u{52A0}\u{8F7D}\u{FF0C}\u{8017}\u{65F6} %.2f \u{79D2}", tick_() - __SkinHubLoadStart),
 				Duration = 5
 			})
@@ -2104,14 +2104,14 @@ Library.Scheme = { BackgroundColor = THEME.Bg, MainColor = THEME.Main, AccentCol
 	DestructiveColor = c3rgb(220, 38, 38), DarkColor = THEME.Dark,
 	WhiteColor = THEME.White, BackgroundImage = ""
 }
-Window = Library:CreateWindow({ Title = "Skin HUB " .. VERSION, Footer = "Created by 神的魔改 \u{67F3}\u{53F6}\u{FF3B}Willow leaf\u{FF3D}",
+Window = Library:CreateWindow({ Title = "KH " .. VERSION, Footer = "KH ",
 	NotifySide = "Right", ShowCustomCursor = true, CornerRadius = 6,
 	TabButtonsStyle = { Gap = 6, Padding = 6, CornerRadius = 6, Indicator = true, IndicatorWidth = 2, IndicatorHeight = 20 },
 	Icon = SkinHubLogo, IconSize = UDim2.fromOffset(44, 44),
 	Animations = { ToggleWindow = false, TabSwitch = true, Groupbox = true, Dropdown = true, KeyPicker = true },
 	TabTransitionTime = 0.22, TabSwipeOffset = 26, TabSwipeFrom = "Auto"
 })
-Window:SetBackgroundImage("https://aka.doubaocdn.com/s/jn0SUgLVob")
+Window:SetBackgroundImage("https://gitee.com/cxrcnb/shendeceshi/raw/master/40E5D0C5060E564C3F40EA7F634614B9.jpg")
 task.defer(function()
 	local tries = 0
 	while (not Library.Window or not Library.Window.MainFrame) and tries < 100 do
@@ -2122,7 +2122,7 @@ task.defer(function()
 		return
 	end
 	local MainFrame = Library.Window.MainFrame
-	local IMAGE_URL = "https://aka.doubaocdn.com/s/4FpVNxZ8d9"
+	local IMAGE_URL = ""
 	local WIDTH = 800
 	local HEIGHT = 300
 	local OFFSET_X = 8
@@ -2643,7 +2643,7 @@ for _, child in Library.Floats:GetChildren() do
 			oldScale:Destroy()
 		end
 		task.spawn(function()
-			local IMAGE_URL = "https://aka.doubaocdn.com/s/kkSjEeMFM4"
+			local IMAGE_URL = "https://gitee.com/cxrcnb/shendeceshi/raw/master/3d9a7e6eb5d463c8286173dd68beeef0.jpg"
 			pcall(function()
 				if isfile and writefile and getcustomasset then
 					local f = "SkinHubFloatingIcon3.png"
@@ -3606,7 +3606,7 @@ do
 	local MasterGroup = Tabs.Home:AddGroupbox({ Side = "Left", Name = "\u{4FE1}\u{606F}", IconName = "info",
 		Description = "\u{7248}\u{672C}\u{4FE1}\u{606F}"
 	})
-	MasterGroup:AddLabel("\u{5E08}\u{5085}\u{FF1A}\u{5C0F}\u{76AE}")
+	MasterGroup:AddLabel("师承：袁世凯")
 	MasterGroup:AddLabel("\u{82F1}\u{6587}\u{7FFB}\u{8BD1}\u{FF1A}Zephy")
 	MasterGroup:AddLabel("\u{811A}\u{672C}\u{4F18}\u{5316}\u{FF1A}Zephy")
 	local gameNameCache = L.profileInfo and L.profileInfo.gameName ~= "Unknown" and L.profileInfo.gameName or "Unknown"
@@ -28210,7 +28210,7 @@ local function findTitleLabel()
 	end
 	for _, d in mf:GetDescendants() do
 		if d:IsA("TextLabel") and d.Text then
-			if d.Text == "Skin HUB " .. VERSION or d.Text:find("Skin HUB") then
+			if d.Text == "KH " .. VERSION or d.Text:find("H") then
 				return d
 			end
 		end
